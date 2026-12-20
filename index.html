@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Inicio — Mi Web</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="index.html">Mi Web</a>
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="informe.html">Sahel central</a>
+      <a href="#proximos">Próximos apartados</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Informes y análisis</h1>
+      <p>Espacio central para publicar informes interactivos, notas y nuevos apartados sin mezclar estilos entre secciones.</p>
+    </section>
+
+    <section class="grid" aria-label="Apartados disponibles">
+      <a class="card" href="informe.html">
+        <div>
+          <h2>Sahel central: dónde y cuándo se concentra la violencia</h2>
+          <p>Malí, Burkina Faso y Níger (2018-2026). Mapa interactivo por año, círculos concéntricos, evolución mensual y escenarios.</p>
+        </div>
+        <span class="card-meta">Abrir informe →</span>
+      </a>
+
+      <div class="card" id="proximos">
+        <div>
+          <h2>Próximo apartado</h2>
+          <p>Duplica <code>informe.html</code> o crea una nueva página enlazada en el menú cuando quieras añadir otra sección.</p>
+        </div>
+        <span class="card-meta">Pendiente</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Mi Web · Publicación estática
+  </footer>
+</body>
+</html>
